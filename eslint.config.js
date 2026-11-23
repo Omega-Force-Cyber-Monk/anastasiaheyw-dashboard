@@ -1,6 +1,8 @@
 import { FlatCompat } from "@eslint/eslintrc";
 import tseslint from "typescript-eslint";
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 
 const compat = new FlatCompat({
   baseDirectory: import.meta.dirname,
